@@ -1,0 +1,330 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+@import "swiper/css";
+@import "swiper/css/navigation";
+@import "swiper/css/pagination";
+@import "../themes/colors/colors.scss";
+@import "../themes/mixins/mixins.scss";
+
+// Global styling
+
+html {
+  scroll-behavior: smooth;
+}
+
+:root {
+  --font-konnect: 'Konnect', sans-serif;
+  --font-inter: 'Inter', sans-serif;
+}
+
+html,
+body {
+  font-family: var(--font-inter);
+  font-size: 16px;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-konnect);
+}
+
+h1 {
+  // font-size: 2.813rem;
+  font-size: 3.375rem;
+
+  @include md {
+    font-size: 3.375rem;
+  }
+
+  @include lg {
+    font-size: 4.5rem;
+  }
+}
+
+h2 {
+  // font-size: 2.344rem;
+  font-size: 2.813rem;
+
+  @include md {
+    font-size: 2.813rem;
+  }
+
+  @include lg {
+    font-size: 3.75rem;
+  }
+}
+
+h3 {
+  // font-size: 1.875rem;
+  font-size: 2.25rem;
+  line-height: 125%;
+
+  @include md {
+    font-size: 2.25rem;
+  }
+
+  @include lg {
+    font-size: 3rem;
+  }
+}
+
+h4 {
+  // font-size: 1.406rem;
+  font-size: 1.688rem;
+
+  @include md {
+    font-size: 1.688rem;
+  }
+
+  @include lg {
+    font-size: 2.25rem;
+  }
+}
+
+h5 {
+  // font-size: 1.172rem;
+  font-size: 1.406rem;
+
+  @include md {
+    font-size: 1.406rem;
+  }
+
+  @include lg {
+    font-size: 1.875rem;
+  }
+}
+
+h6 {
+  // font-size: 0.938rem;
+  font-size: 1.125rem;
+
+  @include md {
+    font-size: 1.125rem;
+  }
+
+  @include lg {
+    font-size: 1.5rem;
+  }
+}
+
+p {
+  // font-size: 0.781rem;
+  font-size: 0.938rem;
+
+  @include md {
+    font-size: 0.938rem;
+  }
+
+  @include lg {
+    font-size: 1.25rem;
+  }
+}
+
+li {
+  // font-size: 0.781rem;
+  font-size: 0.938rem;
+
+  @include md {
+    font-size: 0.938rem;
+  }
+
+  @include lg {
+    font-size: 1.25rem;
+  }
+}
+
+small {
+  line-height: 1.3rem;
+  // font-size: 0.703rem;
+  font-size: 0.844rem;
+
+  @include md {
+    font-size: 0.844rem;
+  }
+
+  @include lg {
+    line-height: 1.75rem;
+    font-size: 1.125rem;
+  }
+}
+
+.x-small {
+  // font-size: 0.625rem;
+  font-size: 0.75rem;
+
+  @include md {
+    font-size: 0.75rem;
+  }
+
+  @include lg {
+    font-size: 1rem;
+  }
+}
+
+.xx-small {
+  // font-size: 0.547rem;
+  font-size: 0.656rem;
+
+  @include md {
+    font-size: 0.656rem;
+  }
+
+  @include lg {
+    font-size: 0.875rem;
+  }
+}
+
+.xxx-small {
+  // font-size: 0.469rem;
+  font-size: 0.563rem;
+
+  @include md {
+    font-size: 0.563rem;
+  }
+
+  @include lg {
+    font-size: 0.75rem;
+  }
+}
+
+// Home testimonial styling
+.home_testimonial_container {
+  .swiper {
+    overflow-x: hidden;
+    overflow-y: visible;
+    height: 26rem;
+
+    @include md {
+      height: 28rem;
+    }
+
+    @include lg {
+      height: 28rem;
+    }
+
+    @include xxl {
+      height: 28rem;
+    }
+  }
+
+  .swiper-slide {
+    opacity: 0.3;
+    transform: scale(0.9);
+  }
+
+  .swiper-slide-prev,
+  .swiper-slide-next {
+    @include xl {
+      width: 74% !important;
+    }
+  }
+
+  .swiper-slide-active {
+    opacity: 1 !important;
+    transform: scale(1) !important;
+
+    @include xl {
+      width: 50% !important;
+    }
+  }
+
+  .swiper-button-prev {
+    @include lg {
+      left: 35rem;
+    }
+
+    @include xxl {
+      left: 50rem;
+    }
+  }
+
+  .swiper-button-next {
+    @include lg {
+      right: 35rem;
+    }
+
+    @include xxl {
+      right: 50rem;
+    }
+  }
+
+  .swiper-button-prev,
+  .swiper-button-next {
+    position: absolute;
+    top: 20rem;
+    width: 24%;
+    height: auto;
+    margin-top: 1rem;
+    z-index: 10;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: $black;
+
+    @include md {
+      top: 22rem;
+      width: 50%;
+    }
+
+    @include lg {
+      width: fit-content;
+      top: 22rem;
+    }
+
+    @include xxl {
+      top: 23rem;
+    }
+  }
+
+  .swiper-button-next::after,
+  .swiper-button-prev::after {
+    border: 1.5px solid $gray-300;
+    border-radius: 2.5rem;
+    width: 6rem;
+    text-align: center;
+    padding-bottom: 1px;
+  }
+
+  .swiper-button-next::after {
+    content: "→";
+  }
+
+  .swiper-button-prev::after {
+    content: "←";
+  }
+
+  .swiper-horizontal > .swiper-pagination-bullets,
+  .swiper-pagination-bullets.swiper-pagination-horizontal {
+    width: fit-content;
+    left: 32%;
+    bottom: 2.5rem;
+
+    @include md {
+      left: 42%;
+    }
+
+    @include lg {
+      left: 46%;
+    }
+
+    @include xxl {
+      left: 48%;
+      bottom: 1.5rem;
+    }
+  }
+
+  .swiper-pagination-bullet-active {
+    background: $black;
+    width: 3rem;
+    border-radius: 0.5rem;
+  }
+}
+
+// Services carousel styling
+.services_carousel_container {
+  .swiper-horizontal > .swiper-pagination-bullets,
+  .swiper-pagination-bullets.swiper-pagination-horizontal {
+    display: none;
+  }
+}

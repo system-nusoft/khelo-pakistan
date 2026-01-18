@@ -1,0 +1,149 @@
+@import "../../../themes/colors/colors.scss";
+@import "../../../themes/mixins/mixins.scss";
+
+.competition_container {
+  padding: 4rem 0rem;
+
+  @include md {
+    padding: 4rem 0rem;
+  }
+
+  @include lg {
+    padding: 6rem 0rem;
+  }
+
+  @include xxl {
+    margin: 6rem auto;
+  }
+
+  .headings_wrapper {
+    padding: 0rem 1.25rem 0rem;
+
+    @include md {
+      padding: 0;
+    }
+  }
+
+  .heading {
+    font-weight: 700;
+
+    @include lg {
+      width: 55%;
+      margin: 0 auto;
+    }
+  }
+
+  .sub_heading {
+    margin-top: 0.5rem;
+
+    @include lg {
+      margin: 1rem auto 0;
+      width: 70%;
+    }
+  }
+}
+
+.box_1 {
+  h4 {
+    top: 8rem;
+    left: 1.25rem;
+    width: 50%;
+
+    @include md {
+      left: 1.25rem;
+      top: 1.25rem;
+    }
+
+    @include lg {
+      top: 2rem;
+      width: 40%;
+    }
+  }
+}
+
+.box_1_mob {
+  h6 {
+    bottom: 1.25rem;
+    width: 90%;
+    text-align: center;
+    left: 50%;
+    transform: translateX(-50%);
+  }
+}
+
+.box_2 {
+  h6 {
+    bottom: 1.25rem;
+    left: 1.25rem;
+    width: 50%;
+
+    @include md {
+      left: 1.25rem;
+      top: 1.25rem;
+    }
+
+    @include lg {
+      top: 2rem;
+    }
+  }
+}
+
+.box_3 {
+  h6 {
+    bottom: 1.25rem;
+    left: 1.25rem;
+    width: 50%;
+
+    @include md {
+      left: 1.25rem;
+      top: 1.25rem;
+    }
+
+    @include lg {
+      top: 2rem;
+    }
+  }
+}
+
+.content_wrapper {
+  margin-top: 2rem;
+
+  @include lg {
+    margin-top: 2.5rem;
+  }
+
+  .content_box {
+    background-color: $white;
+    position: relative;
+
+    .content_box_text_wrapper {
+      //   padding: 0 1.5rem 1.5rem;
+
+      .content_box_heading {
+        font-weight: 600;
+        color: $white;
+        font-style: italic;
+        position: absolute;
+      }
+    }
+
+    .content_box_text_wrapper_mob {
+      .content_box_heading {
+        font-weight: 600;
+        color: $white;
+        font-style: italic;
+        position: absolute;
+      }
+    }
+
+    .content_box_img {
+      margin: 1rem auto 0;
+    }
+
+    .center_box_img {
+      @include md {
+        margin-bottom: 1rem;
+      }
+    }
+  }
+}

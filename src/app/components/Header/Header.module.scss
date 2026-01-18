@@ -1,0 +1,53 @@
+@import "../../../themes/colors/colors.scss";
+@import "../../../themes/mixins/mixins.scss";
+
+.header_container {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background-color: transparent;
+  transition: transform 0.3s ease, background-color 0.3s ease-in-out;
+  z-index: 1000;
+
+  &.visible {
+    transform: translateY(0);
+  }
+
+  &.hidden {
+    transform: translateY(-100%);
+  }
+}
+
+.scrolled {
+  background-color: $background;
+}
+
+.header_logo {
+  width: 4rem;
+  height: auto;
+
+  @include md {
+    width: 4rem;
+  }
+
+  @include lg {
+    width: 5.3rem;
+  }
+}
+
+.header_inner_div {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1rem 1.25rem;
+
+  @include md {
+    padding: 1rem 1.25rem;
+  }
+
+  @include lg {
+    padding: 1.5rem 2.5rem;
+  }
+}

@@ -1,0 +1,103 @@
+@import "../../../themes/colors/colors.scss";
+@import "../../../themes/mixins/mixins.scss";
+
+.hero_container {
+  padding: calc(15vh + 1rem) 1.25rem;
+  background: $background;
+  background-image: url("../../public/assets/images/kp-mobile-hero-bg.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  height: 100vh;
+  margin-top: -1.5rem;
+
+  @include md {
+    padding: calc(20vh + 1rem) 1.25rem 1.25rem;
+    background-image: url("../../public/assets/images/kp-hero-section-bg.png");
+  }
+
+  @include lg {
+    padding: calc(25vh + 1rem) 2.5rem 2.5rem;
+  }
+
+  @include xxl {
+    padding: calc(30vh + 2rem) 2.5rem 4.5rem;
+    margin: -2rem auto;
+  }
+}
+
+.hero_heading {
+  color: $white;
+  font-weight: 800;
+  margin-bottom: 1rem;
+  font-style: italic;
+  line-height: 115%;
+}
+
+.hero_sub_heading {
+  color: $white;
+  width: 80%;
+}
+
+.partnership_text {
+  color: $white;
+}
+
+.pmyp_image {
+  width: 6.3rem;
+  height: 4.9rem;
+
+  @include lg {
+    width: 8.3rem;
+    height: 6.5rem;
+  }
+}
+
+.yellow_section {
+  background-color: $primary;
+  background-image: url("../../public/assets/images/kp-yellow-section-bg.png");
+  background-repeat: no-repeat;
+  background-position: bottom;
+  background-size: contain;
+  padding: 4rem 1.25rem 8rem;
+  text-align: center;
+
+  span {
+    font-weight: 700;
+    font-style: italic;
+  }
+
+  @include md {
+    padding: 4rem 4rem 12rem;
+  }
+
+  @include lg {
+    padding: 8rem 4rem 20rem;
+  }
+
+  @include xxl {
+    padding: 8rem 4rem 30rem;
+  }
+}
+
+.filledBtn {
+  background-color: $primary;
+  border-radius: 31.25rem;
+  color: $white;
+  padding: 1.31rem;
+  letter-spacing: 1px;
+  margin-left: 1rem;
+
+  @include md {
+    padding: 0.93rem;
+  }
+
+  @include lg {
+    padding: 1.5rem;
+  }
+
+  &:hover {
+    background-color: $primary-hover;
+    transition: 0.5s;
+  }
+}

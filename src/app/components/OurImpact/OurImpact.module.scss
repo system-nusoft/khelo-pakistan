@@ -1,0 +1,74 @@
+@import "../../../themes/colors/colors.scss";
+@import "../../../themes/mixins/mixins.scss";
+
+.our_impact_container {
+  padding: 4rem 1.25rem;
+
+  @include md {
+    padding: 4rem 1.25rem;
+  }
+
+  @include lg {
+    padding: 6rem 4rem;
+  }
+
+  @include xxl {
+    width: 85%;
+    margin: 6rem auto;
+  }
+
+  .heading {
+    font-weight: 700;
+
+    @include lg {
+      width: 55%;
+      margin: 0 auto;
+    }
+  }
+
+  .sub_heading {
+    margin-top: 0.5rem;
+
+    @include lg {
+      margin: 1rem auto 0;
+      width: 70%;
+    }
+  }
+}
+
+.content_wrapper {
+  margin-top: 2rem;
+
+  @include lg {
+    margin-top: 6rem;
+  }
+
+  .content_box {
+    background-color: $gray-25;
+    box-shadow: 0px 20px 24px 0px rgba(16, 24, 40, 0.08), 10px 8px 8px -4px rgba(16, 24, 40, 0.03);
+
+    .content_box_text_wrapper {
+      padding: 0 1.5rem 1.5rem;
+      text-align: center;
+
+      .content_box_heading {
+        font-weight: 600;
+        margin-bottom: 0.5rem;
+      }
+
+      .content_box_body {
+        font-weight: 400;
+      }
+    }
+
+    .content_box_img {
+      margin: 1rem auto 0;
+    }
+
+    .center_box_img {
+      @include md {
+        margin-bottom: 1rem;
+      }
+    }
+  }
+}

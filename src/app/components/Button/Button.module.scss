@@ -1,0 +1,106 @@
+@import "../../../themes/colors/colors.scss";
+@import "../../../themes/mixins/mixins.scss";
+
+.filledBtn {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  background-color: $black;
+  color: $white;
+  padding: 1rem 1.25rem;
+  font-size: 1.125rem;
+  transition: 0.5s;
+  border: 2px solid $black;
+
+  @include md {
+    padding: 0.84rem 1.125rem;
+    font-size: 0.93rem;
+  }
+
+  @include lg {
+    padding: 1rem 1.5rem;
+    font-size: 1.25rem;
+  }
+
+  &:hover {
+    background-color: $primary-hover;
+    color: $black;
+    transition: 0.5s;
+  }
+
+  &:disabled {
+    background-color: $gray-200;
+    color: $gray-400;
+  }
+}
+
+.grayBtn {
+  display: flex;
+  padding: 1.125rem 1.75rem;
+  align-items: center;
+  gap: 0.5rem;
+  background-color: $gray-200;
+  border-radius: 31.25rem;
+  color: $gray-800;
+  font-size: 0.92rem;
+
+  @include md {
+    padding: 0.92rem;
+    font-size: 0.92rem;
+  }
+
+  @include lg {
+    font-size: 1.63rem;
+    padding: 1.5rem;
+  }
+}
+
+.outlinedBtn {
+  display: flex;
+  padding: 0.75rem 1rem;
+  font-size: 0.92rem;
+  justify-content: center;
+  align-items: center;
+  gap: 0.75rem;
+  color: $black;
+  background-color: $white;
+  transition: 0.5s;
+  border: 2px solid black;
+
+  @include md {
+    padding: 0.92rem;
+    font-size: 0.92rem;
+  }
+
+  @include lg {
+    font-size: 1.25rem;
+    padding: 0.75rem 1.5rem;
+  }
+
+  &:hover {
+    background-color: $primary;
+    transition: 0.5s;
+  }
+}
+
+.whiteBtn {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  background-color: $white;
+  border-radius: 31.25rem;
+  color: $black;
+  padding: 1.25rem 1.5rem;
+  font-size: 1.25rem;
+
+  @include md {
+    padding: 0.84rem 1.125rem;
+    font-size: 0.93rem;
+  }
+
+  @include lg {
+    padding: 1.12rem 1.5rem;
+    font-size: 1.25rem;
+  }
+}
+

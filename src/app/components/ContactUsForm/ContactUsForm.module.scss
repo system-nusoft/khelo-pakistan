@@ -1,0 +1,43 @@
+@import "../../../themes/colors/colors.scss";
+@import "../../../themes/mixins/mixins.scss";
+
+.contact_form_container {
+  padding: 4rem 1.25rem;
+
+  @include lg {
+    padding: 6rem 2.5rem;
+  }
+
+  @include xxl {
+    width: 85%;
+    margin: 0 auto;
+  }
+}
+
+.form_heading {
+  color: $black;
+  text-align: center;
+  font-weight: 600;
+  margin: 0;
+
+  @include md {
+    margin: 1rem auto 0rem;
+  }
+
+  @include lg {
+    margin: auto;
+  }
+}
+
+.form_sub_heading {
+  text-align: center;
+}
+
+.input_fields_div {
+  border: 1px solid $gray-300;
+  padding: 1.06rem;
+
+  @include lg {
+    padding: 1.5rem;
+  }
+}

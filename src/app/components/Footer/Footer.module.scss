@@ -1,0 +1,118 @@
+@import "../../../themes/colors/colors.scss";
+@import "../../../themes/mixins/mixins.scss";
+
+.footer_container {
+  padding: 1.25rem;
+  height: 100vh;
+  background-color: $background;
+  background-image: url('../../public/assets/images/kp-footer-bg-mob.png');
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+
+  @include lg {
+    height: 65vh;
+    background-image: url('../../public/assets/images/kp-footer-bg.png');
+    padding: 2.5rem;
+  }
+
+}
+
+.footer_copyright_text {
+  color: $gray-800;
+  font-size: 1rem;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+  margin: 4.5rem 0 4.5rem;
+
+  @include md {
+    font-size: 0.53rem;
+    margin: 0;
+  }
+
+  @include lg {
+    font-size: 1rem;
+  }
+}
+
+.quick_links_text {
+  color: $gray-400;
+}
+
+.footer_anchor {
+  color: $white;
+  font-size: 1.125rem;
+  font-style: normal;
+  font-weight: 500;
+  line-height: normal;
+  margin-top: 1rem;
+
+  &:hover {
+    transition: 0.5s;
+
+    &::after {
+      width: 100%;
+    }
+  }
+
+  position: relative;
+  width: fit-content;
+
+  &::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -4px;
+    height: 2px;
+    width: 0;
+    background-color: $white;
+    transition: 0.5s;
+  }
+
+  @include md {
+    font-size: 0.6rem;
+    margin-top: 0rem;
+  }
+
+  @include lg {
+    font-size: 1.1rem;
+  }
+}
+
+.footer_social_icon {
+  margin-left: 1rem;
+  cursor: pointer;
+  border-radius: 50%;
+  width: 4rem;
+
+  &:hover {
+    background-color: $gray-200;
+    transition: 0.5s;
+  }
+
+  @include md {
+    width: 2.5rem;
+  }
+
+  @include lg {
+    width: 4rem;
+  }
+}
+
+.nusoft_text {
+  background: $black;
+  padding: 0.5rem;
+  
+  span, p {
+    color: $white;
+  }
+
+  span {
+    font-size: inherit;
+  }
+
+  @include lg {
+    padding: 1rem;
+  }
+}

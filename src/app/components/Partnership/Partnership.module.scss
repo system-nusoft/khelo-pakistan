@@ -1,0 +1,80 @@
+@import "../../../themes/colors/colors.scss";
+@import "../../../themes/mixins/mixins.scss";
+
+.hero_container {
+  padding: 4rem 1.25rem;
+
+  @include lg {
+    padding: 6rem 2.5rem;
+  }
+
+  @include xxl {
+    width: 85%;
+    margin: 6rem auto;
+  }
+}
+
+.hero_heading {
+  font-weight: 700;
+  margin-bottom: 1rem;
+  line-height: 115%;
+  text-align: center;
+}
+
+.hero_sub_heading {
+  margin: auto;
+  text-align: center;
+  
+  @include md {
+    width: 70%;
+  }
+}
+
+.pm_programme_image {
+  margin: auto;
+  width: 15rem;
+  height: 11.25rem;
+
+  @include lg {
+    width: 20rem;
+    height: 15rem;
+  }
+}
+
+.yellow_section {
+  background-color: $primary;
+  background-image: url("../../public/assets/images/kp-yellow-section-bg.png");
+  background-repeat: no-repeat;
+  background-position: bottom;
+  background-size: contain;
+  padding: 8rem 4rem 20rem;
+  text-align: center;
+  font-weight: 300;
+
+  span {
+    font-weight: 700;
+    font-style: italic;
+  }
+}
+
+.filledBtn {
+  background-color: $primary;
+  border-radius: 31.25rem;
+  color: $white;
+  padding: 1.31rem;
+  letter-spacing: 1px;
+  margin-left: 1rem;
+
+  @include md {
+    padding: 0.93rem;
+  }
+
+  @include lg {
+    padding: 1.5rem;
+  }
+
+  &:hover {
+    background-color: $primary-hover;
+    transition: 0.5s;
+  }
+}
